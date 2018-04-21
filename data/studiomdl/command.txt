@@ -1,0 +1,1 @@
+.\studiomdl.exe -game "C:\Users\Giers\Desktop\TEXTURES\borealalyphexport" "C:\Users\Giers\Desktop\TEXTURES\borealalyphexport\models\pbr\pallet\pallet.qc"
