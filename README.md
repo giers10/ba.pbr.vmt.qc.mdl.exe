@@ -2,9 +2,6 @@
 This tool is a pipeline to convert at least one .smd and a texture to a .mdl with PBR shading in our Source Engine.  
   
   
-https://drive.google.com/file/d/1ZGBM91BZ9_sLs7RUB8Q5wEoI34QwgFm0/view  
-  
-  
 It's very beta. Here's what it does:  
 - Wrap VTFCmd to generate .vmt material files and .vtf textures from images  
 - Create PBR texture map from metallic, roughness, ao  
